@@ -1,0 +1,41 @@
+.un-order{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.link{
+    margin-left: 10px;
+    color: black;
+    text-decoration: none;
+}
+.nav-con{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.img-con{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 4px;
+}
+.logo-style{
+    height: 35px;
+    width: 35px;
+}
+.head{
+    font-size: 30px;
+    color:#000B6D;
+    margin-left: 4px;
+
+}
+.button{
+    background-color:#5F6FFF;
+    padding: 10px;
+    color: white;
+    border:0px;
+    border-radius: 17px;
+    margin-right: 4px;
+}

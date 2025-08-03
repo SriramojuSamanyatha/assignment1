@@ -1,0 +1,19 @@
+.doctors-specialist-con{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+.filter-con{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.specific-doc{
+    border: 1px solid black;
+    padding: 6px;
+    margin-top: 5px;
+}

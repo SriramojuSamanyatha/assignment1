@@ -1,70 +1,76 @@
-# Getting Started with Create React App
+# Title
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+    NirogGyan Frontend Assignment
 
-## Available Scripts
+## Objective
+Your main goal is to create a user-friendly and responsive web application for booking healthcare appointments. This involves displaying doctor information, showing their availability, and allowing users to schedule appointments through a simple interface.
 
-In the project directory, you can run:
+## Tech Stack
 
-### `npm start`
+    Technologies:
+          React JS- for the form (frontend)(React,CSS or CSSframeworks Git and Github For Hosting the repositary.)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Assignment Overview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+You'll be building a **responsive web application** primarily using **React.js**. While **TypeScript is preferred** for its type safety and improved developer experience, you can use JavaScript if you're not yet comfortable with TypeScript. The user interface should be **clean, intuitive, and functional**.
 
-### `npm test`
+For the backend, you have flexibility:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Mock Backend:** You can use static JSON data to simulate API responses. This is a good option if you want to focus primarily on the frontend.
+- **Node.js/Express:** If you're comfortable with backend development, you can create a simple Node.js/Express API to serve your data.
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Completion Instructions
+=> Use modern CSS techniques (e.g., CSS-in-JS, styled-components, or Tailwind CSS) for styling.
+=> using `<form>` elements with `onSubmit` due to sandbox restrictions. Use alternative methods like button click handlers for form submissions.
+=> Use `className` instead of `class` for JSX attributes.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+#### Must Have
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+    Name,password and email are required fields. 
+    Email and password is in a valid format. 
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Setup Instruction
+frontend:
+   Download dependencies by running npm install
+   Start up the app using npm start
+    
+### Submission Instructions
+   GitHub Repository: 
+Create a public GitHub repo containing: 
+○ Frontend (React or HTML/JS). 
+○ Clear README with setup instructions. 
+2. Hosting: 
+○ Deploy the frontend on Vercel or Netlify. 
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Additional Notes
 
-## Learn More
+Adhering to these constraints will help you build a modern and maintainable React application.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **React:** Use React for your frontend. You can choose to use it with or without Next.js.
+- **TypeScript:** While not strictly mandatory, **TypeScript is strongly preferred** for its benefits in larger applications and team environments.
+- **Functional Components & Hooks:** Leverage React's functional components and hooks (e.g., `useState`, `useEffect`, `useContext`) for state management and side effects.
+- **State Management:** Use **React Context API** or **local component state** for managing your application's data. Avoid external state management libraries like Redux for this assignment unless you are very comfortable with them.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Evaluation Criteria
 
-### Code Splitting
+- **Design Fidelity**: How closely the implementation matches the Adobe XD design.
+- **Code Quality**: Cleanliness, modularity, and readability of the codebase.
+- **Functionality**: Seamless navigation and functionality of the application.
+- **Deployment**: Successful hosting and accessibility of the deployed application.
+- **Repository**: Organization and documentation in the GitHub repository.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+## Resources
+Font-families:Roboto,
+colors:aliceblue,#1d976c,#219a6f, #55cba1,  #6697ff
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Design files
 
-### Making a Progressive Web App
+    Extra Small (Size < 576px), Small (Size >= 576px), Medium (Size >= 768px)
+    Large (Size >= 992px) and Extra Large (Size >= 1200px)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

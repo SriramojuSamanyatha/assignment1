@@ -1,0 +1,68 @@
+.app-con{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 10px;
+}
+.specific-img{
+    background-color: #5F6FFF;
+    border-radius: 10px;
+
+
+}
+.doc-img{
+    width: 270px;
+}
+.specific-details{
+    border: 1px solid black;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 10px;
+}
+.special{
+    font-size: bold;
+}
+.text{
+    font-size: 18px;
+    font-weight: 600;
+}
+.doc-experience{
+    background-color: transparent;
+    padding: 4px;
+    border-radius: 6px;
+}
+.datecon{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding: 15px;
+    margin: 3px;
+
+}
+.datecon:hover{
+     border:3px solid #5F6FFF;
+    border-radius: 20px;
+}
+.un-time{
+    display: flex;
+    flex-direction: row;
+    
+    justify-content: space-between;
+    align-items: center;
+
+}
+.un-date{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.book-appointment{
+    background-color: #5F6FFF;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    border: 0px;
+}
+.booking-head{
+    font-weight: 600;
+}

@@ -1,0 +1,19 @@
+.about{
+    height: 450px;
+    width: 500px;
+    margin: 40px;
+}
+.content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.about-head{
+    text-align: center;
+    font-weight: 600;
+}
+.description{
+    font-family: 'Roboto';
+    font-size: 22px;
+}

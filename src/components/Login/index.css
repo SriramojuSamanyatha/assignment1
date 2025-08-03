@@ -1,0 +1,39 @@
+.login-con{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+}
+.login-content{
+     box-shadow: 0 0 20px rgba(3, 3, 3, 0.1);
+     padding: 20px;
+}
+.log-head{
+    color: #4B5563;
+    font-size: 20px;
+    text-align: center;
+
+}
+.log-para{
+    color: #4B5563;
+    text-align: center;
+}
+.input-label{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+.label{
+    color: black;
+    font-size: 12px;
+}
+.button-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.here{
+    color: #5F6FFF;
+    font-size: 14px;
+}
